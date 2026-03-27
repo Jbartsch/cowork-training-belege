@@ -1,14 +1,14 @@
-# Cowork Training: Uebungsmaterial Belege
+# Cowork Training: Übungsmaterial Belege
 
-Beispiel-Belege fuer das Claude Cowork Foundations Training.
+Beispiel-Belege für das Claude Cowork Foundations Training.
 
 ## Verwendung
 
 1. `belege.zip` herunterladen
 2. In einen lokalen Ordner entpacken
 3. In Claude Cowork auf diesen Ordner zugreifen
-4. Claude bitten, die Belege zu analysieren und eine Spesenuebersicht zu erstellen
+4. Claude bitten, die Belege zu analysieren und eine Spesenübersicht zu erstellen
 
 ## Kontext
 
-Dieses Material gehoert zum Training "Claude Cowork Foundations" fuer das Speaker Boutique Team. Die Belege sind fiktiv und dienen ausschliesslich Uebungszwecken.
+Dieses Material gehört zum Training "Claude Cowork Foundations" für das Speaker Boutique Team. Die Belege sind fiktiv und dienen ausschließlich Übungszwecken.
